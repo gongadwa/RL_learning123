@@ -1,0 +1,17 @@
+{
+    "num_iot": 50,
+    "num_fog": 5,
+    "task_arrival_prob": 0.3,
+    "num_episodes": 1000,
+    "batch_size": 32,
+    "lr": 0.001,
+    "optimizer": "rms_prop",
+    "learning_freq": 10,
+    "seed": 0,
+    "plot": false,
+    "random": false,
+    "path": null,
+    "training_var": null,
+    "plot_color": "red",
+    "plot_label": "X"
+}
